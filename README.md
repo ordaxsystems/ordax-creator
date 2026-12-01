@@ -1,12 +1,15 @@
-# OrdaX Creator — histórico
+# OrdaX Creator — repositório arquivado
 
-Este repositório é **histórico e não é mais uma fonte ativa de código, build ou distribuição**.
+O produto **OrdaX Creator foi aposentado em 2026-11-30**, conforme ADR-032 em `ordaxsystems/ordax-os`.
 
-O Creator Windows, seu Core Go, adaptadores, testes, sincronização Owner Development e publicação oficial pertencem exclusivamente ao monorepo **[ordaxsystems/ordax-os](https://github.com/ordaxsystems/ordax-os)**, módulo **[`creator/`](https://github.com/ordaxsystems/ordax-os/tree/main/creator)**, com `ordax-os/main` como fonte única de verdade.
+Este repositório permanece público e arquivado exclusivamente para preservar proveniência e histórico. Não é fonte ativa de código, build, workflow, release, instalador ou distribuição. Não reative o projeto, não publique novas versões e não use artefatos históricos como downloads oficiais.
 
-- **Código e desenvolvimento:** https://github.com/ordaxsystems/ordax-os/tree/main/creator
-- **Release Windows Owner Development:** https://github.com/ordaxsystems/ordax-os/releases/tag/creator-owner-prototype
-- **Contratos de mídia/instalação e integrações:** https://github.com/ordaxsystems/ordax-os/tree/main/docs/contracts
-- **Política DEV:** https://github.com/ordaxsystems/ordax-os/blob/main/docs/DEVELOPMENT-WORKFLOW.md
+## Estado canônico
 
-O histórico anterior de commits permanece preservado para auditoria e proveniência. A última revisão funcional desta origem foi `8a23779346cbe78ea022d3eb00640fa912840689`. Não abra novas alterações, releases, workflows ou branches de desenvolvimento neste repositório.
+- **Produto:** aposentado; não integra a arquitetura ativa do OrdaX.
+- **Código ativo:** não existe módulo Creator no `ordaxsystems/ordax-os/main`.
+- **Preparação USB:** o fluxo próprio do Creator foi removido. A distribuição futura do OrdaX OS depende de uma imagem oficial completa, assinada e verificável; quando liberada, será gravada com ferramenta externa compatível.
+- **Fonte de verdade:** `ordaxsystems/ordax-os/main`, incluindo ADR-032, contratos de distribuição e documentação atual.
+- **Histórico:** commits, tags e arquivos antigos permanecem apenas como evidência histórica, não como instrução operacional.
+
+Não abra branches, pull requests, workflows, releases ou publicações neste repositório. Qualquer referência antiga a `creator/`, ao instalador Creator ou a releases Creator está supersedida pela aposentadoria do produto.
